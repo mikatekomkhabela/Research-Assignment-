@@ -1,2 +1,6 @@
-# Research-Assignment-
-Data Analytics- SQL Assignment 1
+# Data Analytics Research Assignment- 1
+This research assignment explores the importance of 
+Databases, 
+APIs,
+Data ethics and Governance, 
+Machine learning and AI; 
